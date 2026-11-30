@@ -2,7 +2,7 @@
 
 A folder system for Claude Code that keeps itself current.
 
-[![Watch the 51-second demo](docs/demo-poster.png)](docs/demo.mp4)
+https://github.com/user-attachments/assets/aa3f9338-7786-41db-8536-05edda67b315
 
 *The 51-second demo: a price changes, one file misses it, and the skills catch it, fix it and prove it.*
 
