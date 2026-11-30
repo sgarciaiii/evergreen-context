@@ -2,6 +2,10 @@
 
 A folder system for Claude Code that keeps itself current.
 
+[![Watch the 51-second demo](docs/demo-poster.png)](docs/demo.mp4)
+
+*The 51-second demo: a price changes, one file misses it, and the skills catch it, fix it and prove it.*
+
 Built by Jimmy Garcia III. Free to use and change (see `LICENSE`).
 
 This is a folder of plain Markdown files that turns Claude Code into an assistant that knows who you are, what you are working on and what you have already decided. It also ships the part most setups skip: five skills that keep those files true as things change.
